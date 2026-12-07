@@ -21,7 +21,7 @@ studying:    BBA & Artificial Intelligence for Business @ ESADE (2024-2029)
 based_in:    Barcelona, Spain  |  Fort Lauderdale, Florida
 experience:
   - AI Engineering Intern @ Agentic Edge (2026)
-  - AI Model Evaluator @ Mercor (top 500 of 9,000 contractors)
+  - LLM Evaluator @ Mercor (top 500 of 9,000 contractors)
   - AI Adoption Consultant @ Gilda's Club South Florida (Copilot training)
 focus:       [gadgets, agentic systems, LLM evaluation]
 languages:   [English, Spanish]
