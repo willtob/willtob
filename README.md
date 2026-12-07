@@ -23,7 +23,7 @@ experience:
   - AI Engineering Intern @ Agentic Edge (2026)
   - AI Model Evaluator @ Mercor (top 500 of 9,000 contractors)
   - AI Adoption Consultant @ Gilda's Club South Florida (Copilot training)
-focus:       [AI agents, RAG, LLM evaluation, ESP32 hardware (C/C++, FreeRTOS)]
+focus:       [gadgets, agentic systems, LLM evaluation]
 languages:   [English, Spanish]
 ```
 
