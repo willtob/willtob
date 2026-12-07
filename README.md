@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/willtob">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=0E75B6&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Will;BBA+%2B+AI+for+Business+%40+ESADE;I+build+AI+agents%2C+RAG+and+small+gadgets;Barcelona+%E2%80%A2+Fort+Lauderdale" alt="typing header" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=0E75B6&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Will;BBA+%2B+AI+for+Business+%40+ESADE;I+build+small+gadgets+and+agentic+systems;Barcelona+%E2%80%A2+Fort+Lauderdale" alt="typing header" />
 </a>
 
 <p>
